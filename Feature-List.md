@@ -1,7 +1,6 @@
 # Games
 * Retrieve a list of games
 * Add a game to a user's list
-* Edit the user's progress and status of the game
 * Delete a game off a user's list
 
 # Shelves
@@ -15,3 +14,7 @@
 * add a new review to a game
 * edit an existing review
 * delete an existing review
+
+# Game Status
+* Retrieve a user's progress game
+* update the user's progress game
