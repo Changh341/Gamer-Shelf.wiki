@@ -1,3 +1,4 @@
+11/15/21 Revision to accommodate for Games, Shelves, Reviews feature.
 # Browsing
 This page will allow users to look for games and add them to a corresponding list
 ![List](https://user-images.githubusercontent.com/83061284/141861927-d4dda7c7-48f2-4cba-9546-09aecd57eb74.png)
