@@ -1,1 +1,1 @@
-Welcome to the gamer-shelf wiki!
+Welcome to the Gamer Shelf wiki!
