@@ -1,2 +1,2 @@
-11/15/21 Revision accompanying the following features: Games, Shelves, Reviews, Game status
-![DB](https://user-images.githubusercontent.com/83061284/141862351-c5bbd6d8-bef0-4627-a046-98530005f2d6.PNG)
+11/16/21 Revision 1.1 accompanying the following features: Games, Shelves, Reviews, Game status. Removed Relationship table in 1.1
+![DB1 1](https://user-images.githubusercontent.com/83061284/142043270-fc62a136-31c0-4023-9c1e-9e6b765f98ba.PNG)
